@@ -1,0 +1,44 @@
+============================================================
+INSTALLING AND USING THE meera R PACKAGE FROM GITHUB
+============================================================
+
+PREREQUISITE:
+  The devtools package must be installed in R.
+
+  > install.packages("devtools")
+
+
+INSTALLATION FROM GITHUB:
+
+  > library(devtools)
+  > install_github("meerahayek/meera")
+
+
+USAGE:
+
+  1. Load the package:
+     > library(meera)
+
+  2. Create a Genome object:
+     > g1 <- new("Genome",
+                genomeName = "Human",
+                totalChromosomes = 46,
+                totalProteins = 20000)
+
+  3. Inspect the object:
+     > g1
+
+  4. Access individual slots:
+     > g1@genomeName
+     > g1@totalChromosomes
+     > g1@totalProteins
+
+  5. Compute average proteins per chromosome:
+     > avgProteinPerCh(g1)
+
+  6. Another example:
+     > g2 <- new("Genome",
+                genomeName = "Mouse",
+                totalChromosomes = 40,
+                totalProteins = 22000)
+     > avgProteinPerCh(g2)
